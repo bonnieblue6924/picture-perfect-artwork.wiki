@@ -1,1 +1,1 @@
-Welcome to the picture-perfect-artwork wiki!
+![](https://render.fineartamerica.com/images/rendered/default/framed-print/images/artworkimages/medium/3/1-fallen-angel-2-bonnie-allison.jpg?imgWI=24&imgHI=19.5&sku=HP2&mat1=PM1001&mat2=&t=1&b=1&l=1&r=1&off=0.5&frameW=1.25)Welcome to the picture-perfect-artwork wiki!
